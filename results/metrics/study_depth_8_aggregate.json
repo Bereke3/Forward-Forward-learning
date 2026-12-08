@@ -1,0 +1,48 @@
+{
+  "experiment": "study_depth_8",
+  "runs": 6,
+  "algorithms": {
+    "backprop": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "best_validation_accuracy": {
+          "mean": 0.9781333333333333,
+          "std": 0.0008621678104251853
+        },
+        "total_training_seconds": {
+          "mean": 27.052316736623954,
+          "std": 0.024658762237204406
+        },
+        "best_epoch": {
+          "mean": 13.666666666666666,
+          "std": 1.5275252316519468
+        }
+      }
+    },
+    "forward-forward": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "best_validation_accuracy": {
+          "mean": 0.9140333333333333,
+          "std": 0.0006806859285553921
+        },
+        "total_training_seconds": {
+          "mean": 42.12413563769466,
+          "std": 0.04714547944727759
+        },
+        "best_epoch": {
+          "mean": 14,
+          "std": 1.0
+        }
+      }
+    }
+  }
+}

@@ -39,7 +39,11 @@ def main() -> None:
         axis.errorbar(x, [100 * value["mean"] for value in values],
                       yerr=[100 * (value["std"] or 0) for value in values],
                       color=color, marker="o", capsize=4, label=algorithm)
-    axis.set_xticks(x)
+    if kind == "width":
+        axis.set_xscale("log", base=2)
+    elif kind == "data":
+        axis.set_xscale("log")
+    axis.set_xticks(x, labels=[str(int(value)) if kind == "data" else str(value) for value in x])
     axis.set_xlabel({"depth": "Hidden layers", "width": "Neurons per layer",
                      "data": "Training data (%)"}[kind])
     axis.set_ylabel("Best validation accuracy (%)")

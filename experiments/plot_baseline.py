@@ -30,6 +30,7 @@ def main() -> None:
     figure, (curves_ax, test_ax) = plt.subplots(1, 2, figsize=(11, 4.5))
     algorithms = aggregate["algorithms"]
     colors = {"backprop": "#2563eb", "forward-forward": "#ea580c"}
+    test_means = []
     for index, (algorithm, group) in enumerate(algorithms.items()):
         curves = []
         for seed in group["seeds"]:
@@ -47,6 +48,7 @@ def main() -> None:
         curves_ax.fill_between(epochs, 100 * (mean - std), 100 * (mean + std),
                                color=color, alpha=0.16)
         test = group["metrics"]["test_accuracy"]
+        test_means.append(100 * test["mean"])
         test_ax.errorbar(index, 100 * test["mean"], yerr=100 * (test["std"] or 0),
                          fmt="o", color=color, capsize=5, markersize=8)
     curves_ax.set(xlabel="Epoch", ylabel="Validation accuracy (%)", title="Mean ± sample SD")
@@ -55,9 +57,11 @@ def main() -> None:
     test_ax.set(xlabel="Algorithm", ylabel="Test accuracy (%)",
                 title="Best validation checkpoint")
     test_ax.set_xticks(range(len(algorithms)), list(algorithms))
-    test_ax.set_ylim(90, 100)
+    test_ax.set_ylim(max(0, min(test_means) - 3), min(100, max(test_means) + 3))
     test_ax.grid(axis="y", alpha=0.2)
-    figure.suptitle(f"{args.experiment_name} · {len(next(iter(algorithms.values()))['seeds'])} seeds")
+    dataset_label = "Fashion-MNIST" if "fashion" in args.experiment_name.lower() else "MNIST"
+    figure.suptitle(f"{dataset_label} · {args.experiment_name} · "
+                    f"{len(next(iter(algorithms.values()))['seeds'])} seeds")
     figure.tight_layout()
     output = root / "figures" / f"{args.experiment_name}_comparison.png"
     output.parent.mkdir(parents=True, exist_ok=True)

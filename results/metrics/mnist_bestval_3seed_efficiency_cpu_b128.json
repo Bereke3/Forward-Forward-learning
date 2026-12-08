@@ -1,0 +1,371 @@
+{
+  "experiment": "mnist_bestval_3seed",
+  "device": "cpu",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python_version": "3.13.3",
+  "torch_version": "2.15.0",
+  "torch_cpu_threads": 4,
+  "batch_size": 128,
+  "warmup_batches": 5,
+  "repeats": 3,
+  "targets": [
+    0.9,
+    0.94,
+    0.95,
+    0.97
+  ],
+  "method": "Full model.predict timed after host-to-device transfer; data loading excluded. Each batch synchronized before and after timing. Time-to-target sums training seconds through first qualifying validation epoch; validation time excluded.",
+  "completed_at_utc": "2026-12-08T13:06:52.440024+00:00",
+  "algorithms": {
+    "backprop": {
+      "runs": [
+        {
+          "seed": 42,
+          "best_epoch": 29,
+          "inference": {
+            "batch_latency_mean_ms": 0.0856424051136533,
+            "batch_latency_p50_ms": 0.08508301107212901,
+            "batch_latency_p95_ms": 0.09117502486333251,
+            "amortized_ms_per_image": 0.000676575000397861,
+            "throughput_images_per_second": 1478032.7375559965,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.2338472079718485
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.2338472079718485
+            },
+            "0.95": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.2338472079718485
+            },
+            "0.97": {
+              "reached": true,
+              "epoch": 4,
+              "training_seconds": 5.0121805829694495
+            }
+          }
+        },
+        {
+          "seed": 123,
+          "best_epoch": 20,
+          "inference": {
+            "batch_latency_mean_ms": 0.08803796571313958,
+            "batch_latency_p50_ms": 0.08566700853407383,
+            "batch_latency_p95_ms": 0.10214137146249413,
+            "amortized_ms_per_image": 0.0006954999291338027,
+            "throughput_images_per_second": 1437814.6684291272,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.3147587080020458
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.3147587080020458
+            },
+            "0.95": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.3147587080020458
+            },
+            "0.97": {
+              "reached": true,
+              "epoch": 2,
+              "training_seconds": 2.630878833006136
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "best_epoch": 30,
+          "inference": {
+            "batch_latency_mean_ms": 0.08496678314458594,
+            "batch_latency_p50_ms": 0.08462497498840094,
+            "batch_latency_p95_ms": 0.08885803399607539,
+            "amortized_ms_per_image": 0.000671237586842229,
+            "throughput_images_per_second": 1489785.4643456445,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.3727284590131603
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.3727284590131603
+            },
+            "0.95": {
+              "reached": true,
+              "epoch": 2,
+              "training_seconds": 2.7184176259906963
+            },
+            "0.97": {
+              "reached": true,
+              "epoch": 3,
+              "training_seconds": 4.088369750999846
+            }
+          }
+        }
+      ],
+      "inference_summary": {
+        "batch_latency_mean_ms": {
+          "mean": 0.08621571799045961,
+          "std": 0.001613863790219261
+        },
+        "batch_latency_p50_ms": {
+          "mean": 0.08512499819820125,
+          "std": 0.000522284086148296
+        },
+        "batch_latency_p95_ms": {
+          "mean": 0.09405814344063401,
+          "std": 0.00709549456414257
+        },
+        "amortized_ms_per_image": {
+          "mean": 0.0006811041721246309,
+          "std": 1.2749523942732153e-05
+        },
+        "throughput_images_per_second": {
+          "mean": 1468544.290110256,
+          "std": 27253.694854955094
+        }
+      },
+      "time_to_target_summary": {
+        "0.9": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 1.3071114583290182,
+            "std": 0.06975572229839772
+          },
+          "epoch": {
+            "mean": 1,
+            "std": 0.0
+          }
+        },
+        "0.94": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 1.3071114583290182,
+            "std": 0.06975572229839772
+          },
+          "epoch": {
+            "mean": 1,
+            "std": 0.0
+          }
+        },
+        "0.95": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 1.7556745139881968,
+            "std": 0.83474091339198
+          },
+          "epoch": {
+            "mean": 1.3333333333333333,
+            "std": 0.5773502691896257
+          }
+        },
+        "0.97": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 3.9104763889918104,
+            "std": 1.200576545781016
+          },
+          "epoch": {
+            "mean": 3,
+            "std": 1.0
+          }
+        }
+      }
+    },
+    "forward-forward": {
+      "runs": [
+        {
+          "seed": 42,
+          "best_epoch": 29,
+          "inference": {
+            "batch_latency_mean_ms": 1.2312897297805214,
+            "batch_latency_p50_ms": 1.180624996777624,
+            "batch_latency_p95_ms": 1.2943496229127043,
+            "amortized_ms_per_image": 0.009727188865266119,
+            "throughput_images_per_second": 102804.62463012346,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.650062375003472
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 25,
+              "training_seconds": 40.96034966810839
+            },
+            "0.95": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            },
+            "0.97": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            }
+          }
+        },
+        {
+          "seed": 123,
+          "best_epoch": 30,
+          "inference": {
+            "batch_latency_mean_ms": 1.1949906747528836,
+            "batch_latency_p50_ms": 1.2043329770676792,
+            "batch_latency_p95_ms": 1.2327750097028911,
+            "amortized_ms_per_image": 0.00944042633054778,
+            "throughput_images_per_second": 105927.41948148597,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.6489750830223784
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 23,
+              "training_seconds": 37.86418895912357
+            },
+            "0.95": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            },
+            "0.97": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "best_epoch": 30,
+          "inference": {
+            "batch_latency_mean_ms": 1.1571964004886521,
+            "batch_latency_p50_ms": 1.1638330179266632,
+            "batch_latency_p95_ms": 1.1963750002905726,
+            "amortized_ms_per_image": 0.009141851563860352,
+            "throughput_images_per_second": 109387.0309547804,
+            "timed_batches": 237,
+            "timed_images": 30000
+          },
+          "time_to_target": {
+            "0.9": {
+              "reached": true,
+              "epoch": 1,
+              "training_seconds": 1.7087638329830952
+            },
+            "0.94": {
+              "reached": true,
+              "epoch": 26,
+              "training_seconds": 43.29610920796404
+            },
+            "0.95": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            },
+            "0.97": {
+              "reached": false,
+              "epoch": null,
+              "training_seconds": null
+            }
+          }
+        }
+      ],
+      "inference_summary": {
+        "batch_latency_mean_ms": {
+          "mean": 1.1944922683406858,
+          "std": 0.037049179047613644
+        },
+        "batch_latency_p50_ms": {
+          "mean": 1.1829303305906553,
+          "std": 0.020348159513777192
+        },
+        "batch_latency_p95_ms": {
+          "mean": 1.241166544302056,
+          "std": 0.04952342939643834
+        },
+        "amortized_ms_per_image": {
+          "mean": 0.009436488919891416,
+          "std": 0.00029268851447614743
+        },
+        "throughput_images_per_second": {
+          "mean": 106039.6916887966,
+          "std": 3292.6390695188156
+        }
+      },
+      "time_to_target_summary": {
+        "0.9": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 1.669267097002982,
+            "std": 0.03420949671911475
+          },
+          "epoch": {
+            "mean": 1,
+            "std": 0.0
+          }
+        },
+        "0.94": {
+          "reached_count": 3,
+          "total_runs": 3,
+          "training_seconds": {
+            "mean": 40.706882611732,
+            "std": 2.7248162431514285
+          },
+          "epoch": {
+            "mean": 24.666666666666668,
+            "std": 1.5275252316519468
+          }
+        },
+        "0.95": {
+          "reached_count": 0,
+          "total_runs": 3,
+          "training_seconds": null,
+          "epoch": null
+        },
+        "0.97": {
+          "reached_count": 0,
+          "total_runs": 3,
+          "training_seconds": null,
+          "epoch": null
+        }
+      }
+    }
+  }
+}

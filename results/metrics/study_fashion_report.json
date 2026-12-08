@@ -1,0 +1,61 @@
+{
+  "kind": "fashion",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 30,
+  "dataset": "FashionMNIST",
+  "hyperparameters": {
+    "backprop": {
+      "learning_rate": 0.001
+    },
+    "forward-forward": {
+      "learning_rate": 0.001,
+      "threshold": 0.5
+    }
+  },
+  "evaluation": "test only after training",
+  "completed_at_utc": "2026-12-08T14:29:59.954676+00:00",
+  "variants": [
+    {
+      "name": "study_fashion_transfer",
+      "parameters": {
+        "dataset": "FashionMNIST"
+      },
+      "algorithms": {
+        "backprop": {
+          "best_validation_accuracy": {
+            "mean": 0.8983666666666666,
+            "std": 0.001537313674346716
+          },
+          "test_accuracy": {
+            "mean": 0.8911333333333333,
+            "std": 0.0026102362600602443
+          },
+          "total_training_seconds": {
+            "mean": 40.29076829036543,
+            "std": 0.4955634064901256
+          },
+          "parameter_count": 269322
+        },
+        "forward-forward": {
+          "best_validation_accuracy": {
+            "mean": 0.8523333333333333,
+            "std": 0.002650157228040114
+          },
+          "test_accuracy": {
+            "mean": 0.8423333333333333,
+            "std": 0.002657693235370339
+          },
+          "total_training_seconds": {
+            "mean": 49.99173637524169,
+            "std": 0.7995259046343374
+          },
+          "parameter_count": 269312
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "kind": "depth",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "epochs": 15,
+  "dataset": "MNIST",
+  "hyperparameters": {
+    "backprop": {
+      "learning_rate": 0.001
+    },
+    "forward-forward": {
+      "learning_rate": 0.001,
+      "threshold": 0.5
+    }
+  },
+  "evaluation": "validation only",
+  "completed_at_utc": "2026-12-08T14:02:21.729320+00:00",
+  "variants": [
+    {
+      "name": "study_depth_2",
+      "parameters": {
+        "hidden_layers": 2,
+        "width": 256
+      },
+      "algorithms": {
+        "backprop": {
+          "best_validation_accuracy": {
+            "mean": 0.9795,
+            "std": 0.0014000000000000123
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 20.213153569609858,
+            "std": 0.17184822508977216
+          },
+          "parameter_count": 269322
+        },
+        "forward-forward": {
+          "best_validation_accuracy": {
+            "mean": 0.9277666666666667,
+            "std": 0.0024006943440041035
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 25.150662223051768,
+            "std": 0.2224142130582512
+          },
+          "parameter_count": 269312
+        }
+      }
+    },
+    {
+      "name": "study_depth_4",
+      "parameters": {
+        "hidden_layers": 4,
+        "width": 256
+      },
+      "algorithms": {
+        "backprop": {
+          "best_validation_accuracy": {
+            "mean": 0.9800333333333333,
+            "std": 0.002441993720985673
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 22.257747610856313,
+            "std": 0.09060837638201155
+          },
+          "parameter_count": 400906
+        },
+        "forward-forward": {
+          "best_validation_accuracy": {
+            "mean": 0.9248333333333333,
+            "std": 0.0014047538337137123
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 30.65490390236179,
+            "std": 0.4149275435718201
+          },
+          "parameter_count": 400896
+        }
+      }
+    },
+    {
+      "name": "study_depth_8",
+      "parameters": {
+        "hidden_layers": 8,
+        "width": 256
+      },
+      "algorithms": {
+        "backprop": {
+          "best_validation_accuracy": {
+            "mean": 0.9781333333333333,
+            "std": 0.0008621678104251853
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 27.052316736623954,
+            "std": 0.024658762237204406
+          },
+          "parameter_count": 664074
+        },
+        "forward-forward": {
+          "best_validation_accuracy": {
+            "mean": 0.9140333333333333,
+            "std": 0.0006806859285553921
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 42.12413563769466,
+            "std": 0.04714547944727759
+          },
+          "parameter_count": 664064
+        }
+      }
+    },
+    {
+      "name": "study_depth_16",
+      "parameters": {
+        "hidden_layers": 16,
+        "width": 256
+      },
+      "algorithms": {
+        "backprop": {
+          "best_validation_accuracy": {
+            "mean": 0.9443,
+            "std": 0.013289469515371938
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 36.01877258366827,
+            "std": 0.6823500818442191
+          },
+          "parameter_count": 1190410
+        },
+        "forward-forward": {
+          "best_validation_accuracy": {
+            "mean": 0.9007666666666666,
+            "std": 0.0039828800299950545
+          },
+          "test_accuracy": null,
+          "total_training_seconds": {
+            "mean": 65.03055513937336,
+            "std": 0.5393476727295485
+          },
+          "parameter_count": 1190400
+        }
+      }
+    }
+  ]
+}

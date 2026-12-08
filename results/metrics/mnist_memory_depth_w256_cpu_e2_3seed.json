@@ -1,0 +1,951 @@
+{
+  "device": "cpu",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "epochs": 2,
+  "max_batches": null,
+  "depths": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "width": 256,
+  "completed_at_utc": "2026-12-08T13:35:42.430305+00:00",
+  "method": "One fresh process per algorithm and seed. Peak process RSS is the OS ru_maxrss high-water mark over imports, MNIST loading, model creation and training. Pre-training RSS is measured after loading data and model. Peak growth is the increase in the process high-water mark during training. No validation, test, or checkpoint writing occurs in these workers. MPS driver allocation is only sampled before and after training, not peaked.",
+  "runs": [
+    {
+      "algorithm": "backprop",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269322,
+      "before_training": {
+        "rss_mb": 396.34375,
+        "process_peak_rss_mb": 396.34375
+      },
+      "after_training": {
+        "rss_mb": 412.40625,
+        "process_peak_rss_mb": 412.40625
+      },
+      "peak_process_rss_mb": 412.40625,
+      "peak_growth_during_training_mb": 16.0625,
+      "total_training_seconds": 2.631003333022818,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269312,
+      "before_training": {
+        "rss_mb": 396.5,
+        "process_peak_rss_mb": 396.5
+      },
+      "after_training": {
+        "rss_mb": 416.15625,
+        "process_peak_rss_mb": 416.15625
+      },
+      "peak_process_rss_mb": 416.15625,
+      "peak_growth_during_training_mb": 19.65625,
+      "total_training_seconds": 3.385091290983837,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269322,
+      "before_training": {
+        "rss_mb": 396.5,
+        "process_peak_rss_mb": 396.5
+      },
+      "after_training": {
+        "rss_mb": 412.125,
+        "process_peak_rss_mb": 412.125
+      },
+      "peak_process_rss_mb": 412.125,
+      "peak_growth_during_training_mb": 15.625,
+      "total_training_seconds": 2.7274108750279993,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269312,
+      "before_training": {
+        "rss_mb": 396.4375,
+        "process_peak_rss_mb": 396.4375
+      },
+      "after_training": {
+        "rss_mb": 414.40625,
+        "process_peak_rss_mb": 414.40625
+      },
+      "peak_process_rss_mb": 414.40625,
+      "peak_growth_during_training_mb": 17.96875,
+      "total_training_seconds": 3.2659433749504387,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269322,
+      "before_training": {
+        "rss_mb": 396.3125,
+        "process_peak_rss_mb": 396.3125
+      },
+      "after_training": {
+        "rss_mb": 412.546875,
+        "process_peak_rss_mb": 412.546875
+      },
+      "peak_process_rss_mb": 412.546875,
+      "peak_growth_during_training_mb": 16.234375,
+      "total_training_seconds": 2.7115032089641318,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 2,
+      "hidden_dims": [
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 269312,
+      "before_training": {
+        "rss_mb": 396.375,
+        "process_peak_rss_mb": 396.375
+      },
+      "after_training": {
+        "rss_mb": 412.71875,
+        "process_peak_rss_mb": 412.71875
+      },
+      "peak_process_rss_mb": 412.71875,
+      "peak_growth_during_training_mb": 16.34375,
+      "total_training_seconds": 3.431968748976942,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400906,
+      "before_training": {
+        "rss_mb": 396.8125,
+        "process_peak_rss_mb": 396.8125
+      },
+      "after_training": {
+        "rss_mb": 412.6875,
+        "process_peak_rss_mb": 412.6875
+      },
+      "peak_process_rss_mb": 412.6875,
+      "peak_growth_during_training_mb": 15.875,
+      "total_training_seconds": 3.1145909169572406,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400896,
+      "before_training": {
+        "rss_mb": 396.5625,
+        "process_peak_rss_mb": 396.5625
+      },
+      "after_training": {
+        "rss_mb": 419.90625,
+        "process_peak_rss_mb": 419.90625
+      },
+      "peak_process_rss_mb": 419.90625,
+      "peak_growth_during_training_mb": 23.34375,
+      "total_training_seconds": 4.3786922069848515,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400906,
+      "before_training": {
+        "rss_mb": 396.5,
+        "process_peak_rss_mb": 396.5
+      },
+      "after_training": {
+        "rss_mb": 412.8125,
+        "process_peak_rss_mb": 412.8125
+      },
+      "peak_process_rss_mb": 412.8125,
+      "peak_growth_during_training_mb": 16.3125,
+      "total_training_seconds": 3.1244421250303276,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400896,
+      "before_training": {
+        "rss_mb": 397.046875,
+        "process_peak_rss_mb": 397.046875
+      },
+      "after_training": {
+        "rss_mb": 419.21875,
+        "process_peak_rss_mb": 419.21875
+      },
+      "peak_process_rss_mb": 419.21875,
+      "peak_growth_during_training_mb": 22.171875,
+      "total_training_seconds": 4.4068130000378005,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400906,
+      "before_training": {
+        "rss_mb": 396.40625,
+        "process_peak_rss_mb": 396.40625
+      },
+      "after_training": {
+        "rss_mb": 415.1875,
+        "process_peak_rss_mb": 415.1875
+      },
+      "peak_process_rss_mb": 415.1875,
+      "peak_growth_during_training_mb": 18.78125,
+      "total_training_seconds": 3.1414402090013027,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 4,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 400896,
+      "before_training": {
+        "rss_mb": 396.421875,
+        "process_peak_rss_mb": 396.421875
+      },
+      "after_training": {
+        "rss_mb": 418.546875,
+        "process_peak_rss_mb": 418.546875
+      },
+      "peak_process_rss_mb": 418.546875,
+      "peak_growth_during_training_mb": 22.125,
+      "total_training_seconds": 4.181496166973375,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664074,
+      "before_training": {
+        "rss_mb": 396.40625,
+        "process_peak_rss_mb": 396.40625
+      },
+      "after_training": {
+        "rss_mb": 417.171875,
+        "process_peak_rss_mb": 417.171875
+      },
+      "peak_process_rss_mb": 417.171875,
+      "peak_growth_during_training_mb": 20.765625,
+      "total_training_seconds": 3.6571810420718975,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664064,
+      "before_training": {
+        "rss_mb": 396.515625,
+        "process_peak_rss_mb": 396.515625
+      },
+      "after_training": {
+        "rss_mb": 420.0,
+        "process_peak_rss_mb": 420.03125
+      },
+      "peak_process_rss_mb": 420.03125,
+      "peak_growth_during_training_mb": 23.515625,
+      "total_training_seconds": 5.7162588339997455,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664074,
+      "before_training": {
+        "rss_mb": 396.4375,
+        "process_peak_rss_mb": 396.4375
+      },
+      "after_training": {
+        "rss_mb": 421.34375,
+        "process_peak_rss_mb": 421.34375
+      },
+      "peak_process_rss_mb": 421.34375,
+      "peak_growth_during_training_mb": 24.90625,
+      "total_training_seconds": 3.6703747080173343,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664064,
+      "before_training": {
+        "rss_mb": 396.34375,
+        "process_peak_rss_mb": 396.34375
+      },
+      "after_training": {
+        "rss_mb": 420.375,
+        "process_peak_rss_mb": 420.40625
+      },
+      "peak_process_rss_mb": 420.40625,
+      "peak_growth_during_training_mb": 24.0625,
+      "total_training_seconds": 5.664771582989488,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664074,
+      "before_training": {
+        "rss_mb": 396.34375,
+        "process_peak_rss_mb": 396.34375
+      },
+      "after_training": {
+        "rss_mb": 416.515625,
+        "process_peak_rss_mb": 416.515625
+      },
+      "peak_process_rss_mb": 416.515625,
+      "peak_growth_during_training_mb": 20.171875,
+      "total_training_seconds": 3.560037040966563,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 8,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 664064,
+      "before_training": {
+        "rss_mb": 396.390625,
+        "process_peak_rss_mb": 396.390625
+      },
+      "after_training": {
+        "rss_mb": 426.28125,
+        "process_peak_rss_mb": 426.3125
+      },
+      "peak_process_rss_mb": 426.3125,
+      "peak_growth_during_training_mb": 29.921875,
+      "total_training_seconds": 5.778388249978889,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190410,
+      "before_training": {
+        "rss_mb": 398.015625,
+        "process_peak_rss_mb": 398.015625
+      },
+      "after_training": {
+        "rss_mb": 424.5,
+        "process_peak_rss_mb": 424.5
+      },
+      "peak_process_rss_mb": 424.5,
+      "peak_growth_during_training_mb": 26.484375,
+      "total_training_seconds": 4.747446458030026,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 42,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190400,
+      "before_training": {
+        "rss_mb": 397.5,
+        "process_peak_rss_mb": 397.5
+      },
+      "after_training": {
+        "rss_mb": 436.875,
+        "process_peak_rss_mb": 436.875
+      },
+      "peak_process_rss_mb": 436.875,
+      "peak_growth_during_training_mb": 39.375,
+      "total_training_seconds": 8.865714708983433,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190410,
+      "before_training": {
+        "rss_mb": 397.4375,
+        "process_peak_rss_mb": 397.4375
+      },
+      "after_training": {
+        "rss_mb": 424.171875,
+        "process_peak_rss_mb": 424.171875
+      },
+      "peak_process_rss_mb": 424.171875,
+      "peak_growth_during_training_mb": 26.734375,
+      "total_training_seconds": 4.761668957944494,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 123,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190400,
+      "before_training": {
+        "rss_mb": 397.53125,
+        "process_peak_rss_mb": 397.53125
+      },
+      "after_training": {
+        "rss_mb": 161.515625,
+        "process_peak_rss_mb": 429.125
+      },
+      "peak_process_rss_mb": 429.125,
+      "peak_growth_during_training_mb": 31.59375,
+      "total_training_seconds": 9.270897626003716,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "backprop",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190410,
+      "before_training": {
+        "rss_mb": 397.578125,
+        "process_peak_rss_mb": 397.578125
+      },
+      "after_training": {
+        "rss_mb": 424.296875,
+        "process_peak_rss_mb": 424.296875
+      },
+      "peak_process_rss_mb": 424.296875,
+      "peak_growth_during_training_mb": 26.71875,
+      "total_training_seconds": 4.835424416989554,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    },
+    {
+      "algorithm": "forward-forward",
+      "seed": 2026,
+      "device": "cpu",
+      "depth": 16,
+      "hidden_dims": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "epochs": 2,
+      "max_batches": null,
+      "parameter_count": 1190400,
+      "before_training": {
+        "rss_mb": 397.5,
+        "process_peak_rss_mb": 397.5
+      },
+      "after_training": {
+        "rss_mb": 433.3125,
+        "process_peak_rss_mb": 433.34375
+      },
+      "peak_process_rss_mb": 433.34375,
+      "peak_growth_during_training_mb": 35.84375,
+      "total_training_seconds": 8.798764540988486,
+      "python_version": "3.13.3",
+      "torch_version": "2.15.0"
+    }
+  ],
+  "summary_by_depth": {
+    "2": {
+      "backprop": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 412.359375,
+            "std": 0.214808235701055
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.3854166666667,
+            "std": 0.10045469542700995
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 15.973958333333334,
+            "std": 0.3141881485803265
+          }
+        }
+      },
+      "forward-forward": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 414.4270833333333,
+            "std": 1.7188446943611086
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.4375,
+            "std": 0.0625
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 17.989583333333332,
+            "std": 1.6563482675250798
+          }
+        }
+      }
+    },
+    "4": {
+      "backprop": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 413.5625,
+            "std": 1.4086784586980805
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.5729166666667,
+            "std": 0.21271435267356392
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 16.989583333333332,
+            "std": 1.5669727648664904
+          }
+        }
+      },
+      "forward-forward": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 419.2239583333333,
+            "std": 0.6797024663103212
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.6770833333333,
+            "std": 0.32787689032369044
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 22.546875,
+            "std": 0.6905118685620111
+          }
+        }
+      }
+    },
+    "8": {
+      "backprop": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 418.34375,
+            "std": 2.6187145731493917
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.3958333333333,
+            "std": 0.047735163489123336
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 21.947916666666668,
+            "std": 2.5791349032104414
+          }
+        }
+      },
+      "forward-forward": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 422.25,
+            "std": 3.523220960640987
+          },
+          "pre_training_rss_mb": {
+            "mean": 396.4166666666667,
+            "std": 0.08884751098558323
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 25.833333333333332,
+            "std": 3.551323385226743
+          }
+        }
+      }
+    },
+    "16": {
+      "backprop": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 424.3229166666667,
+            "std": 0.1656053447456734
+          },
+          "pre_training_rss_mb": {
+            "mean": 397.6770833333333,
+            "std": 0.3014990758001313
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 26.645833333333332,
+            "std": 0.14004510062238285
+          }
+        }
+      },
+      "forward-forward": {
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "metrics": {
+          "peak_process_rss_mb": {
+            "mean": 433.1145833333333,
+            "std": 3.880078996725883
+          },
+          "pre_training_rss_mb": {
+            "mean": 397.5104166666667,
+            "std": 0.018042195912175804
+          },
+          "peak_growth_during_training_mb": {
+            "mean": 35.604166666666664,
+            "std": 3.8961536187416086
+          }
+        }
+      }
+    }
+  }
+}

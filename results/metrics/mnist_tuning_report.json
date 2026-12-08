@@ -1,0 +1,165 @@
+{
+  "dataset": "MNIST",
+  "seed": 42,
+  "epochs_per_trial": 15,
+  "trials_per_algorithm": 6,
+  "selection_rule": "Highest best validation accuracy; test set was not evaluated",
+  "completed_at_utc": "2026-12-08T13:46:27.465753+00:00",
+  "algorithms": {
+    "backprop": {
+      "trials": [
+        {
+          "candidate": {
+            "learning_rate": 0.0001
+          },
+          "experiment_name": "mnist_tune_backprop_00",
+          "best_validation_accuracy": 0.9755,
+          "best_epoch": 15,
+          "training_seconds": 19.62377908191411,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.0003
+          },
+          "experiment_name": "mnist_tune_backprop_01",
+          "best_validation_accuracy": 0.9802,
+          "best_epoch": 11,
+          "training_seconds": 19.883171044057235,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.001
+          },
+          "experiment_name": "mnist_tune_backprop_02",
+          "best_validation_accuracy": 0.9805,
+          "best_epoch": 12,
+          "training_seconds": 19.92522749787895,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.003
+          },
+          "experiment_name": "mnist_tune_backprop_03",
+          "best_validation_accuracy": 0.9761,
+          "best_epoch": 14,
+          "training_seconds": 20.163436205824837,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.005
+          },
+          "experiment_name": "mnist_tune_backprop_04",
+          "best_validation_accuracy": 0.9722,
+          "best_epoch": 11,
+          "training_seconds": 19.960791209887248,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.01
+          },
+          "experiment_name": "mnist_tune_backprop_05",
+          "best_validation_accuracy": 0.9686,
+          "best_epoch": 13,
+          "training_seconds": 20.273730877030175,
+          "device": "cpu"
+        }
+      ],
+      "selected": {
+        "candidate": {
+          "learning_rate": 0.001
+        },
+        "experiment_name": "mnist_tune_backprop_02",
+        "best_validation_accuracy": 0.9805,
+        "best_epoch": 12,
+        "training_seconds": 19.92522749787895,
+        "device": "cpu"
+      }
+    },
+    "forward-forward": {
+      "trials": [
+        {
+          "candidate": {
+            "learning_rate": 0.0003,
+            "threshold": 0.2
+          },
+          "experiment_name": "mnist_tune_forward_forward_00",
+          "best_validation_accuracy": 0.9135,
+          "best_epoch": 15,
+          "training_seconds": 24.934111998940352,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.0003,
+            "threshold": 0.5
+          },
+          "experiment_name": "mnist_tune_forward_forward_01",
+          "best_validation_accuracy": 0.9211,
+          "best_epoch": 15,
+          "training_seconds": 25.176582671003416,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.001,
+            "threshold": 0.2
+          },
+          "experiment_name": "mnist_tune_forward_forward_02",
+          "best_validation_accuracy": 0.9238,
+          "best_epoch": 15,
+          "training_seconds": 24.944490873080213,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.001,
+            "threshold": 0.5
+          },
+          "experiment_name": "mnist_tune_forward_forward_03",
+          "best_validation_accuracy": 0.929,
+          "best_epoch": 15,
+          "training_seconds": 24.893812915950548,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.003,
+            "threshold": 0.2
+          },
+          "experiment_name": "mnist_tune_forward_forward_04",
+          "best_validation_accuracy": 0.8501,
+          "best_epoch": 7,
+          "training_seconds": 25.26780037302524,
+          "device": "cpu"
+        },
+        {
+          "candidate": {
+            "learning_rate": 0.003,
+            "threshold": 0.5
+          },
+          "experiment_name": "mnist_tune_forward_forward_05",
+          "best_validation_accuracy": 0.9217,
+          "best_epoch": 15,
+          "training_seconds": 25.021386708016507,
+          "device": "cpu"
+        }
+      ],
+      "selected": {
+        "candidate": {
+          "learning_rate": 0.001,
+          "threshold": 0.5
+        },
+        "experiment_name": "mnist_tune_forward_forward_03",
+        "best_validation_accuracy": 0.929,
+        "best_epoch": 15,
+        "training_seconds": 24.893812915950548,
+        "device": "cpu"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "experiment": "mnist_bestval_3seed",
+  "runs": 6,
+  "algorithms": {
+    "backprop": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "test_accuracy": {
+          "mean": 0.9804333333333333,
+          "std": 0.0012055427546683777
+        },
+        "test_macro_f1": {
+          "mean": 0.9803165306816927,
+          "std": 0.0012064761112524373
+        },
+        "best_validation_accuracy": {
+          "mean": 0.9818,
+          "std": 0.0011269427669584684
+        },
+        "total_training_seconds": {
+          "mean": 39.16462158303087,
+          "std": 0.9564367000722859
+        },
+        "best_epoch": {
+          "mean": 26.333333333333332,
+          "std": 5.507570547286102
+        }
+      }
+    },
+    "forward-forward": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "test_accuracy": {
+          "mean": 0.9451,
+          "std": 0.0001000000000000445
+        },
+        "test_macro_f1": {
+          "mean": 0.944544719637501,
+          "std": 0.00013320668168901052
+        },
+        "best_validation_accuracy": {
+          "mean": 0.9442,
+          "std": 0.0006082762530298188
+        },
+        "total_training_seconds": {
+          "mean": 49.546817584351324,
+          "std": 0.3782513493222886
+        },
+        "best_epoch": {
+          "mean": 29.666666666666668,
+          "std": 0.5773502691896257
+        }
+      }
+    }
+  }
+}

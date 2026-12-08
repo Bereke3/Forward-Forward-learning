@@ -1,0 +1,28 @@
+{
+  "experiment_id": "backprop_study_depth_8_seed123",
+  "algorithm": "backprop",
+  "seed": 123,
+  "device": "cpu",
+  "parameter_count": 664074,
+  "best_epoch": 12,
+  "best_validation": {
+    "accuracy": 0.9772,
+    "macro_f1": 0.9769299391934654
+  },
+  "last_validation": {
+    "accuracy": 0.976,
+    "macro_f1": 0.9759280960683485
+  },
+  "test": null,
+  "total_training_seconds": 27.063489667954855,
+  "total_wall_seconds": 30.659884667024016,
+  "best_checkpoint": "results/checkpoints/backprop_study_depth_8_seed123_best.pt",
+  "memory": {
+    "process_rss_mb": 504.84375,
+    "cuda_peak_allocated_mb": null
+  },
+  "torch_version": "2.15.0",
+  "python_version": "3.13.3",
+  "completed_at_utc": "2026-12-08T13:54:28.788760+00:00",
+  "smoke_run": false
+}

@@ -119,7 +119,7 @@ def run_one(algorithm: str, config: dict, loaders: tuple, device: torch.device,
         print(f"{run_id} epoch {epoch}: val_acc={validation['accuracy']:.4f} "
               f"train_s={training['training_seconds']:.2f}", flush=True)
     with csv_path.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     save_checkpoint(checkpoints_dir / f"{run_id}_last.pt", model, config, len(rows), algorithm,

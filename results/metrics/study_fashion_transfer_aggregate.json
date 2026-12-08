@@ -1,0 +1,64 @@
+{
+  "experiment": "study_fashion_transfer",
+  "runs": 6,
+  "algorithms": {
+    "backprop": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "best_validation_accuracy": {
+          "mean": 0.8983666666666666,
+          "std": 0.001537313674346716
+        },
+        "total_training_seconds": {
+          "mean": 40.29076829036543,
+          "std": 0.4955634064901256
+        },
+        "best_epoch": {
+          "mean": 20.666666666666668,
+          "std": 3.0550504633038935
+        },
+        "test_accuracy": {
+          "mean": 0.8911333333333333,
+          "std": 0.0026102362600602443
+        },
+        "test_macro_f1": {
+          "mean": 0.8910578341371869,
+          "std": 0.0026377011623753698
+        }
+      }
+    },
+    "forward-forward": {
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "metrics": {
+        "best_validation_accuracy": {
+          "mean": 0.8523333333333333,
+          "std": 0.002650157228040114
+        },
+        "total_training_seconds": {
+          "mean": 49.99173637524169,
+          "std": 0.7995259046343374
+        },
+        "best_epoch": {
+          "mean": 29.333333333333332,
+          "std": 1.1547005383792515
+        },
+        "test_accuracy": {
+          "mean": 0.8423333333333333,
+          "std": 0.002657693235370339
+        },
+        "test_macro_f1": {
+          "mean": 0.8401505327684293,
+          "std": 0.0032804726621523256
+        }
+      }
+    }
+  }
+}

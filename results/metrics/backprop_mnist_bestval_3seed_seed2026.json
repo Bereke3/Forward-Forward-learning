@@ -1,0 +1,31 @@
+{
+  "experiment_id": "backprop_mnist_bestval_3seed_seed2026",
+  "algorithm": "backprop",
+  "seed": 2026,
+  "device": "cpu",
+  "parameter_count": 269322,
+  "best_epoch": 30,
+  "best_validation": {
+    "accuracy": 0.9812,
+    "macro_f1": 0.9809416788038163
+  },
+  "last_validation": {
+    "accuracy": 0.9812,
+    "macro_f1": 0.9809416788038163
+  },
+  "test": {
+    "accuracy": 0.9803,
+    "macro_f1": 0.9802185097200002
+  },
+  "total_training_seconds": 40.06362412404269,
+  "total_wall_seconds": 47.08926783298375,
+  "best_checkpoint": "results/checkpoints/backprop_mnist_bestval_3seed_seed2026_best.pt",
+  "memory": {
+    "process_rss_mb": 349.078125,
+    "cuda_peak_allocated_mb": null
+  },
+  "torch_version": "2.15.0",
+  "python_version": "3.13.3",
+  "completed_at_utc": "2026-12-08T12:58:41.729366+00:00",
+  "smoke_run": false
+}

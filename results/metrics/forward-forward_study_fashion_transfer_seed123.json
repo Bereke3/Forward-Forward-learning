@@ -1,0 +1,31 @@
+{
+  "experiment_id": "forward-forward_study_fashion_transfer_seed123",
+  "algorithm": "forward-forward",
+  "seed": 123,
+  "device": "cpu",
+  "parameter_count": 269312,
+  "best_epoch": 30,
+  "best_validation": {
+    "accuracy": 0.8523,
+    "macro_f1": 0.8507916814369298
+  },
+  "last_validation": {
+    "accuracy": 0.8523,
+    "macro_f1": 0.8507916814369298
+  },
+  "test": {
+    "accuracy": 0.8451,
+    "macro_f1": 0.8433769746015699
+  },
+  "total_training_seconds": 50.50185137602966,
+  "total_wall_seconds": 60.61727412499022,
+  "best_checkpoint": "results/checkpoints/forward-forward_study_fashion_transfer_seed123_best.pt",
+  "memory": {
+    "process_rss_mb": 254.671875,
+    "cuda_peak_allocated_mb": null
+  },
+  "torch_version": "2.15.0",
+  "python_version": "3.13.3",
+  "completed_at_utc": "2026-12-08T14:28:12.106639+00:00",
+  "smoke_run": false
+}

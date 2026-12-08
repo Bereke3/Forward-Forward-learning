@@ -1,0 +1,28 @@
+{
+  "experiment_id": "forward-forward_study_width_64_seed42",
+  "algorithm": "forward-forward",
+  "seed": 42,
+  "device": "cpu",
+  "parameter_count": 55040,
+  "best_epoch": 15,
+  "best_validation": {
+    "accuracy": 0.9188,
+    "macro_f1": 0.91811083810561
+  },
+  "last_validation": {
+    "accuracy": 0.9188,
+    "macro_f1": 0.91811083810561
+  },
+  "test": null,
+  "total_training_seconds": 20.988490167073905,
+  "total_wall_seconds": 25.04067112499615,
+  "best_checkpoint": "results/checkpoints/forward-forward_study_width_64_seed42_best.pt",
+  "memory": {
+    "process_rss_mb": 537.671875,
+    "cuda_peak_allocated_mb": null
+  },
+  "torch_version": "2.15.0",
+  "python_version": "3.13.3",
+  "completed_at_utc": "2026-12-08T14:03:10.069399+00:00",
+  "smoke_run": false
+}

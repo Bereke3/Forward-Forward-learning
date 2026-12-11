@@ -4,7 +4,7 @@ __pycache__/
 .pytest_cache/
 .coverage
 .DS_Store
-data/
+/data/
 results/metrics/*smoke*
 results/checkpoints/*
 !results/checkpoints/.gitkeep

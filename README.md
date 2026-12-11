@@ -1,6 +1,39 @@
 # Forward-Forward Benchmark
 
-Воспроизводимое сравнение backpropagation (BP) и supervised Forward-Forward (FF) на MNIST и Fashion-MNIST. Реализованы MLP, локальное обучение FF, подбор по validation, многократные запуски, измерения inference и памяти. CIFAR-10 и CNN остаются дополнительными направлениями.
+> A hands-on learning project: I implemented Forward-Forward to understand how it works, then compared it with backpropagation under the same experimental setup.
+
+I started this project out of curiosity about learning without end-to-end backpropagation. Reading about an algorithm was not enough for me, so I built a working version, ran experiments, and checked where my expectations matched the results. This repository reflects how I try to learn something new every day: build it, measure it, and be honest about what I find.
+
+The project compares a supervised Forward-Forward (FF) MLP with a backpropagation (BP) MLP on MNIST and Fashion-MNIST. It includes reproducible training, validation-based checkpoint selection, three-seed runs, inference and memory benchmarks, plots, and a [detailed research report](docs/research_report.md).
+
+## What I learned
+
+- FF trains each layer with its own local objective. Implementing this made the difference from end-to-end backpropagation concrete for me.
+- A working algorithm is not necessarily the best choice for every metric. In this implementation, BP was more accurate and faster on both datasets.
+- Experimental details matter: I used the same train/validation split for both methods, selected checkpoints on validation, and evaluated the test set only after selection.
+- My next questions are whether other label encodings, negative samples, and architecture-specific tuning improve FF.
+
+| Test accuracy, 30 epochs, CPU | Backpropagation | Forward-Forward |
+| --- | ---: | ---: |
+| MNIST | **98.04 ± 0.12%** | 94.51 ± 0.01% |
+| Fashion-MNIST | **89.11 ± 0.26%** | 84.23 ± 0.27% |
+
+Values are mean ± sample standard deviation over three seeds. These numbers describe this particular FF implementation and training budget; they are not a general verdict on the algorithm. See the [full report](docs/research_report.md) for methods, timing, memory, plots, and limitations.
+
+## Quick start
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python run.py --config configs/mnist.yaml --algorithm both
+```
+
+The datasets download on the first run. Python 3.10+ is required. The exact environment used for the reported CPU runs is listed in [`requirements-lock.txt`](requirements-lock.txt).
+
+## Подробная документация
+
+Ниже — команды воспроизведения и подробности экспериментов на русском языке. Полная методика и результаты также приведены в [отчёте](docs/research_report.md). CIFAR-10 и CNN остаются дополнительными направлениями.
 
 ## Установка
 
